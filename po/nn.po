@@ -1,0 +1,462 @@
+# Norwegian Nynorsk translation for gnome-break-timer.
+# Copyright (C) 2026 gnome-break-timer's COPYRIGHT HOLDER
+# This file is distributed under the same license as the gnome-break-timer package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-break-timer master\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-break-timer/"
+"issues\n"
+"POT-Creation-Date: 2025-01-11 09:01+0000\n"
+"PO-Revision-Date: 2026-10-12 12:00+0200\n"
+"Last-Translator: Roy-Magne Mo <rmo@sunnmore.net>\n"
+"Language-Team: Norwegian Nynorsk <i18n-nn@lister.ping.uio.no>\n"
+"Language: nn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/applications/org.gnome.BreakTimer.Daemon.desktop.in.in:3
+#: data/applications/org.gnome.BreakTimer.Settings.desktop.in.in:3
+#: data/autostart/org.gnome.BreakTimer.Daemon.desktop.in.in:3
+#: data/metainfo/org.gnome.BreakTimer.metainfo.xml.in.in:4
+#: src/settings/MainWindow.vala:55 src/settings/MainWindow.vala:184
+msgid "Break Timer"
+msgstr "Break Timer"
+
+#: data/applications/org.gnome.BreakTimer.Daemon.desktop.in.in:4
+#: data/applications/org.gnome.BreakTimer.Settings.desktop.in.in:4
+#: data/autostart/org.gnome.BreakTimer.Daemon.desktop.in.in:4
+#: data/metainfo/org.gnome.BreakTimer.metainfo.xml.in.in:5
+msgid "Computer break reminders for GNOME"
+msgstr "Påminningar om pausar frå datamaskina for GNOME"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/applications/org.gnome.BreakTimer.Settings.desktop.in.in:6
+msgid "break;micro;rest;timer;"
+msgstr "pause;mikropause;kvile;tidtakar;"
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:4
+msgid "True to enable GNOME Break Timer"
+msgstr "true for å slå på GNOME Break Timer"
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:9
+msgid "The current version of GNOME Break Timer's autostart file"
+msgstr "Gjeldande versjon av autostart-fila til GNOME Break Timer"
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:14
+msgid "The list of breaks that are currently enabled"
+msgstr "Lista over pausar som er slått på"
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:19
+msgid "True to enable quiet mode"
+msgstr "true for å slå på stillemodus"
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:20
+msgid "Hides breaks until quiet-mode-expire-time."
+msgstr "Gøymer pausar fram til quiet-mode-expire-time."
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:25
+msgid "Time to end quiet mode."
+msgstr "Tidspunkt for å avslutte stillemodus."
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:26
+msgid "The time to automatically disable quiet mode, in unix time."
+msgstr "Tidspunktet då stillemodus skal slåast av automatisk, i unix-tid."
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:36
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:56
+msgid "Time between breaks"
+msgstr "Tid mellom pausar"
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:37
+msgid "The time between rest breaks, in seconds."
+msgstr "Tida mellom kvilepausar, i sekund."
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:42
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:63
+msgid "Duration of each break"
+msgstr "Lengd på kvar pause"
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:43
+msgid "The duration of each rest break, in seconds."
+msgstr "Lengda på kvar kvilepause, i sekund."
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:48
+msgid "Lock screen during breaks"
+msgstr "Lås skjermen under pausar"
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:49
+msgid "True to lock the screen during rest breaks."
+msgstr "true for å låse skjermen under kvilepausar."
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:57
+msgid "The preferred time between micro breaks, in seconds."
+msgstr "Føretrekt tid mellom mikropausar, i sekund."
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:64
+msgid "The preferred duration of each micro break, in seconds."
+msgstr "Føretrekt lengd på kvar mikropause, i sekund."
+
+#: data/metainfo/org.gnome.BreakTimer.metainfo.xml.in.in:9
+msgid ""
+"Break Timer keeps track of how much you are using the computer, and it "
+"reminds you to take regular breaks. It is designed to encourage healthy "
+"behaviour, with a mix of short breaks for your eyes and wrists, as well as "
+"longer breaks to keep your body moving and your mind on task."
+msgstr ""
+"Break Timer held oversikt over kor mykje du brukar datamaskina, og minner "
+"deg på å ta jamlege pausar. Han er laga for å fremje sunne vanar, med ein "
+"miks av korte pausar for auge og handledd og lengre pausar som held kroppen "
+"i rørsle og tankane på oppgåva."
+
+#: data/metainfo/org.gnome.BreakTimer.metainfo.xml.in.in:12
+msgid ""
+"Break Timer is easy to set up, so you can pick a break schedule that works "
+"for you and it will carry on working in the background."
+msgstr ""
+"Break Timer er enkel å setje opp, så du kan velje eit pauseskjema som passar"
+" for deg, og han held fram å køyre i bakgrunnen."
+
+#: data/metainfo/org.gnome.BreakTimer.metainfo.xml.in.in:16
+#: data/metainfo/org.gnome.BreakTimer.metainfo.xml.in.in:18
+msgid "Dylan McCall, et al."
+msgstr "Dylan McCall m.fl."
+
+#: data/metainfo/org.gnome.BreakTimer.metainfo.xml.in.in:35
+msgid "Easily turn on break timers"
+msgstr "Slå enkelt på pausetidtakarar"
+
+#: data/metainfo/org.gnome.BreakTimer.metainfo.xml.in.in:39
+msgid "Check on their status at any time"
+msgstr "Sjekk statusen deira når som helst"
+
+#: src/common/NaturalTime.vala:46
+#, c-format
+msgid "%d second"
+msgid_plural "%d seconds"
+msgstr[0] "%d sekund"
+msgstr[1] "%d sekund"
+
+#: src/common/NaturalTime.vala:49
+#, c-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d minutt"
+msgstr[1] "%d minutt"
+
+#: src/common/NaturalTime.vala:52
+#, c-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d time"
+msgstr[1] "%d timar"
+
+#: src/daemon/Application.vala:28
+msgid "GNOME Break Timer"
+msgstr "GNOME Break Timer"
+
+#. %s will be replaced with a string that describes a time interval, such as "2 minutes", "40 seconds" or "1 hour"
+#: src/daemon/microbreak/MicroBreakView.vala:58
+#, c-format
+msgid "Microbreak starts in %s"
+msgid_plural "Microbreak starts in %s"
+msgstr[0] "Mikropausen startar om %s"
+msgstr[1] "Mikropausen startar om %s"
+
+#: src/daemon/microbreak/MicroBreakView.vala:63
+msgid "Time for a microbreak"
+msgstr "Tid for ein mikropause"
+
+#: src/daemon/microbreak/MicroBreakView.vala:74
+msgid "Take a break from typing and look away from the screen"
+msgstr "Ta ein pause frå skrivinga og sjå bort frå skjermen"
+
+#: src/daemon/microbreak/MicroBreakView.vala:76
+msgid "It’s time for a micro break"
+msgstr "Det er tid for ein mikropause"
+
+#. %s will be replaced with a string that describes a time interval, such as "2 minutes", "40 seconds" or "1 hour"
+#: src/daemon/microbreak/MicroBreakView.vala:93
+#, c-format
+msgid "You were due to take a micro break %s ago"
+msgid_plural "You were due to take a micro break %s ago"
+msgstr[0] "Du skulle ha teke ein mikropause for %s sidan"
+msgstr[1] "Du skulle ha teke ein mikropause for %s sidan"
+
+#: src/daemon/microbreak/MicroBreakView.vala:98
+msgid "Overdue micro break"
+msgstr "Forsømt mikropause"
+
+#: src/daemon/microbreak/MicroBreakView.vala:108
+msgid "Your micro break has ended"
+msgstr "Mikropausen din er over"
+
+#: src/daemon/microbreak/MicroBreakView.vala:110
+#: src/daemon/restbreak/RestBreakView.vala:146
+msgid "Break is over"
+msgstr "Pausen er over"
+
+#. Label for a notification action that skips the current break
+#: src/daemon/microbreak/MicroBreakView.vala:122
+msgid "Skip this one"
+msgstr "Hopp over denne"
+
+#. Label for a notification action that shows information about the current break
+#: src/daemon/microbreak/MicroBreakView.vala:124
+#: src/daemon/restbreak/RestBreakView.vala:160
+msgid "What should I do?"
+msgstr "Kva skal eg gjere?"
+
+#. %s will be replaced with a string that describes a time interval, such as "2 minutes", "40 seconds" or "1 hour"
+#: src/daemon/restbreak/RestBreakView.vala:61
+#, c-format
+msgid "Break starts in %s"
+msgid_plural "Break starts in %s"
+msgstr[0] "Pausen startar om %s"
+msgstr[1] "Pausen startar om %s"
+
+#: src/daemon/restbreak/RestBreakView.vala:66
+#: src/daemon/restbreak/RestBreakView.vala:82
+msgid "Time for a break"
+msgstr "Tid for ein pause"
+
+#. FIXME: Should say how long the break is?
+#: src/daemon/restbreak/RestBreakView.vala:80
+msgid ""
+"It’s time to take a break. Get away from the computer for a little while!"
+msgstr "Det er tid for ein pause. Gå vekk frå datamaskina ei stund!"
+
+#. %s will be replaced with a string that describes a time interval, such as "2 minutes", "40 seconds" or "1 hour"
+#: src/daemon/restbreak/RestBreakView.vala:102
+#, c-format
+msgid "There is %s remaining in your break"
+msgid_plural "There are %s remaining in your break"
+msgstr[0] "Det er %s att av pausen din"
+msgstr[1] "Det er %s att av pausen din"
+
+#: src/daemon/restbreak/RestBreakView.vala:107
+msgid "Break interrupted"
+msgstr "Pausen vart avbroten"
+
+#. %s will be replaced with a string that describes a time interval, such as "2 minutes", "40 seconds" or "1 hour"
+#: src/daemon/restbreak/RestBreakView.vala:127
+#, c-format
+msgid "You were due to take a break %s ago"
+msgid_plural "You were due to take a break %s ago"
+msgstr[0] "Du skulle ha teke ein pause for %s sidan"
+msgstr[1] "Du skulle ha teke ein pause for %s sidan"
+
+#: src/daemon/restbreak/RestBreakView.vala:132
+msgid "Overdue break"
+msgstr "Forsømt pause"
+
+#: src/daemon/restbreak/RestBreakView.vala:144
+msgid "Your break time has ended"
+msgstr "Pausetida di er over"
+
+#. Label for a notification action that will delay the current break for a few minutes
+#: src/daemon/restbreak/RestBreakView.vala:158
+msgid "Remind me later"
+msgstr "Minn meg på det seinare"
+
+#: src/settings/Application.vala:136
+msgid "translator-credits"
+msgstr "Roy-Magne Mo <rmo@sunnmore.net>"
+
+#: src/settings/BreakSettingsDialog.vala:57
+msgid "A mix of short breaks and long breaks"
+msgstr "Ein miks av korte og lange pausar"
+
+#: src/settings/BreakSettingsDialog.vala:61
+msgid "Occasional long breaks"
+msgstr "Av og til lange pausar"
+
+#: src/settings/BreakSettingsDialog.vala:65
+msgid "Frequent short breaks"
+msgstr "Hyppige korte pausar"
+
+#: src/settings/MainWindow.vala:66
+msgid "About"
+msgstr "Om"
+
+#: src/settings/MainWindow.vala:67
+msgid "Quit"
+msgstr "Avslutt"
+
+#: src/settings/MainWindow.vala:110
+msgid ""
+"Break Timer needs permission to start automatically and run in the background"
+msgstr "Break Timer treng løyve til å starte automatisk og køyre i bakgrunnen"
+
+#. Label for a button that opens GNOME Settings to change permissions
+#: src/settings/MainWindow.vala:113
+msgid "Open Settings"
+msgstr "Opne innstillingar"
+
+#: src/settings/MainWindow.vala:178 data/ui/settings-panels.blp:8
+#: data/ui/settings-panels.blp:46 data/ui/settings-panels.blp:113
+msgid "Welcome Tour"
+msgstr "Velkomsttur"
+
+#: src/settings/microbreak/MicroBreakInfoWidget.vala:32
+#: src/settings/microbreak/MicroBreakSettingsWidget.vala:29
+msgid "Microbreak"
+msgstr "Mikropause"
+
+#. %s will be replaced with a string that describes a time interval, such as "2 minutes", "40 seconds" or "1 hour"
+#: src/settings/microbreak/MicroBreakInfoWidget.vala:52
+#, c-format
+msgid "Take a break from typing and look away from the screen for %s."
+msgid_plural "Take a break from typing and look away from the screen for %s."
+msgstr[0] "Ta ein pause frå skrivinga og sjå bort frå skjermen i %s."
+msgstr[1] "Ta ein pause frå skrivinga og sjå bort frå skjermen i %s."
+
+#: src/settings/microbreak/MicroBreakInfoWidget.vala:57
+msgid "It’s microbreak time"
+msgstr "Det er tid for mikropause"
+
+#: src/settings/microbreak/MicroBreakInfoWidget.vala:59
+msgid "I'll chime when it’s time to use the computer again."
+msgstr "Eg lèt høyre frå meg når det er tid for å bruke datamaskina igjen."
+
+#: src/settings/microbreak/MicroBreakSettingsWidget.vala:30
+msgid "Pause frequently to relax your eyes"
+msgstr "Ta ofte pause for å kvile auga"
+
+#. Label that explains a countdown timer, which shows a string such as "5 minutes"
+#: src/settings/microbreak/MicroBreakStatusWidget.vala:30
+msgid "Your next microbreak is in"
+msgstr "Di neste mikropause er om"
+
+#: src/settings/microbreak/MicroBreakStatusWidget.vala:31
+msgid "It's time for a microbreak"
+msgstr "Det er tid for ein mikropause"
+
+#: src/settings/restbreak/RestBreakInfoWidget.vala:32
+msgid "Break"
+msgstr "Pause"
+
+#. %s will be replaced with a string that describes a time interval, such as "2 minutes", "40 seconds" or "1 hour"
+#: src/settings/restbreak/RestBreakInfoWidget.vala:52
+#, c-format
+msgid "Your break has %s remaining. I’ll remind you when it’s over."
+msgid_plural "Your break has %s remaining. I’ll remind you when it’s over."
+msgstr[0] "Pausen din har %s att. Eg minner deg på når han er over."
+msgstr[1] "Pausen din har %s att. Eg minner deg på når han er over."
+
+#: src/settings/restbreak/RestBreakInfoWidget.vala:57
+msgid "It’s break time"
+msgstr "Det er pausetid"
+
+#: src/settings/restbreak/RestBreakInfoWidget.vala:58
+msgid "Take some time away from the computer. Stretch and move around."
+msgstr "Ta deg litt tid vekk frå datamaskina. Strekk deg og beveg deg rundt."
+
+#: src/settings/restbreak/RestBreakSettingsWidget.vala:29
+msgid "Full break"
+msgstr "Full pause"
+
+#: src/settings/restbreak/RestBreakSettingsWidget.vala:30
+msgid "And take some longer breaks to stretch your legs"
+msgstr "Og ta nokre lengre pausar for å strekke beina"
+
+#: src/settings/restbreak/RestBreakSettingsWidget.vala:34
+msgid "Lock the screen during breaks"
+msgstr "Lås skjermen under pausar"
+
+#. Label that explains a countdown timer, which shows a string such as "30 minutes"
+#: src/settings/restbreak/RestBreakStatusWidget.vala:30
+msgid "Your next full break is in"
+msgstr "Di neste fulle pause er om"
+
+#: src/settings/restbreak/RestBreakStatusWidget.vala:31
+msgid "It's break time"
+msgstr "Det er pausetid"
+
+#: src/settings/timerbreak/TimerBreakSettingsWidget.vala:31
+msgid "Every"
+msgstr "Kvar"
+
+#: src/settings/timerbreak/TimerBreakSettingsWidget.vala:36
+msgid "For"
+msgstr "I"
+
+#: src/settings/widgets/BreakConfigurationChooser.vala:52
+msgid "Choose your break schedule"
+msgstr "Vel pauseskjema"
+
+#: data/ui/settings-panels.blp:21
+msgid "Welcome to Break Timer!"
+msgstr "Velkomen til Break Timer!"
+
+#: data/ui/settings-panels.blp:27
+msgid "Breaks are good for you. We'll help you to take them."
+msgstr "Pausar er bra for deg. Du får hjelp av oss til å ta dei."
+
+#: data/ui/settings-panels.blp:34
+msgid "Just switch me on to get started"
+msgstr "Slå meg på for å kome i gang"
+
+#: data/ui/settings-panels.blp:62
+msgid "Break and micro breaks"
+msgstr "Pausar og mikropausar"
+
+#: data/ui/settings-panels.blp:68
+msgid "Break Timer lets you take small micro breaks as well as longer breaks."
+msgstr "Break Timer lèt deg ta små mikropausar og lengre pausar."
+
+#: data/ui/settings-panels.blp:74
+msgid ""
+"Micro breaks are a chance to look away from the screen and rest your hands."
+msgstr ""
+"Mikropausar er ein sjanse til å sjå bort frå skjermen og kvile hendene."
+
+#: data/ui/settings-panels.blp:80
+msgid "Full breaks are time to get away from your computer and move around."
+msgstr ""
+"Fulle pausar er tid for å kome seg vekk frå datamaskina og røre på seg."
+
+#: data/ui/settings-panels.blp:94
+msgid "You can change the types of breaks and their timings from the settings"
+msgstr "Du kan endre typar pausar og tidsrom i innstillingane"
+
+#: data/ui/settings-panels.blp:104
+msgid "OK, got it!"
+msgstr "Greitt, eg forstår!"
+
+#: data/ui/settings-panels.blp:128
+msgid "You can leave me to it"
+msgstr "Du kan overlate resten til meg"
+
+#: data/ui/settings-panels.blp:134
+msgid ""
+"Break Timer will carry on working in the background, even if you close it."
+msgstr "Break Timer held fram å køyre i bakgrunnen, òg viss du lukkar han."
+
+#: data/ui/settings-panels.blp:148
+msgid "Ready to go"
+msgstr "Klar"
+
+#: data/ui/settings-panels.blp:157
+msgid ""
+"If this continues the next time you log in, please <a href=\"https://"
+"gitlab.gnome.org/GNOME/gnome-break-timer/issues\">open a bug report</a>."
+msgstr ""
+"Viss dette held fram neste gong du loggar inn, kan du <a "
+"href=\"https://gitlab.gnome.org/GNOME/gnome-break-timer/issues\">opne ei "
+"feilmelding</a>."
+
+#: data/ui/settings-panels.blp:159
+msgid "Break Timer isn’t responding"
+msgstr "Break Timer svarar ikkje"
+
+#: data/ui/settings-panels.blp:164
+msgid "Turn me on to get those breaks going"
+msgstr "Slå meg på for å få i gang pausane"
+
+#: data/ui/settings-panels.blp:166
+msgid "Break Timer is taking a break"
+msgstr "Break Timer tek ein pause"
