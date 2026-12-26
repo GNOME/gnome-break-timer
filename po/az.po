@@ -1,0 +1,481 @@
+# Azerbaijani translation for gnome-break-timer.
+# Copyright (C) 2026 gnome-break-timer's COPYRIGHT HOLDER
+# This file is distributed under the same license as the gnome-break-timer package.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-break-timer master\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-break-timer/issues\n"
+"POT-Creation-Date: 2025-01-11 09:01+0000\n"
+"PO-Revision-Date: 2026-12-26 04:00+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/applications/org.gnome.BreakTimer.Daemon.desktop.in.in:3
+#: data/applications/org.gnome.BreakTimer.Settings.desktop.in.in:3
+#: data/autostart/org.gnome.BreakTimer.Daemon.desktop.in.in:3
+#: data/metainfo/org.gnome.BreakTimer.metainfo.xml.in.in:4
+#: src/settings/MainWindow.vala:55 src/settings/MainWindow.vala:184
+msgid "Break Timer"
+msgstr "Fasilə taymeri"
+
+#: data/applications/org.gnome.BreakTimer.Daemon.desktop.in.in:4
+#: data/applications/org.gnome.BreakTimer.Settings.desktop.in.in:4
+#: data/autostart/org.gnome.BreakTimer.Daemon.desktop.in.in:4
+#: data/metainfo/org.gnome.BreakTimer.metainfo.xml.in.in:5
+msgid "Computer break reminders for GNOME"
+msgstr "GNOME üçün kompüter fasiləsi xatırlatmaları"
+
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/applications/org.gnome.BreakTimer.Settings.desktop.in.in:6
+msgid "break;micro;rest;timer;"
+msgstr "fasilə;mikro;istirahət;taymer;break;micro;rest;timer;"
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:4
+msgid "True to enable GNOME Break Timer"
+msgstr "GNOME Fasilə taymerini aktivləşdirmək üçün true"
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:9
+msgid "The current version of GNOME Break Timer's autostart file"
+msgstr "GNOME Fasilə taymerinin avtomatik başlama faylının cari versiyası"
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:14
+msgid "The list of breaks that are currently enabled"
+msgstr "Hazırda aktiv olan fasilələrin siyahısı"
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:19
+msgid "True to enable quiet mode"
+msgstr "Sakit rejimi aktivləşdirmək üçün true"
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:20
+msgid "Hides breaks until quiet-mode-expire-time."
+msgstr "quiet-mode-expire-time vaxtına qədər fasilələri gizlədir."
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:25
+msgid "Time to end quiet mode."
+msgstr "Sakit rejimin bitmə vaxtı."
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:26
+msgid "The time to automatically disable quiet mode, in unix time."
+msgstr "Sakit rejimin avtomatik deaktivləşdiriləcəyi vaxt (unix vaxtı ilə)."
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:36
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:56
+msgid "Time between breaks"
+msgstr "Fasilələr arasındakı vaxt"
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:37
+msgid "The time between rest breaks, in seconds."
+msgstr "İstirahət fasilələri arasındakı vaxt (saniyə ilə)."
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:42
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:63
+msgid "Duration of each break"
+msgstr "Hər fasilənin müddəti"
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:43
+msgid "The duration of each rest break, in seconds."
+msgstr "Hər istirahət fasiləsinin müddəti (saniyə ilə)."
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:48
+msgid "Lock screen during breaks"
+msgstr "Fasilələr zamanı ekranı kilidlə"
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:49
+msgid "True to lock the screen during rest breaks."
+msgstr "İstirahət fasilələri zamanı ekranı kilidləmək üçün true."
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:57
+msgid "The preferred time between micro breaks, in seconds."
+msgstr "Mikro fasilələr arasında üstünlük verilən vaxt (saniyə ilə)."
+
+#: data/gschema/org.gnome.BreakTimer.gschema.xml.in.in:64
+msgid "The preferred duration of each micro break, in seconds."
+msgstr "Hər mikro fasilənin üstünlük verilən müddəti (saniyə ilə)."
+
+#: data/metainfo/org.gnome.BreakTimer.metainfo.xml.in.in:9
+msgid ""
+"Break Timer keeps track of how much you are using the computer, and it "
+"reminds you to take regular breaks. It is designed to encourage healthy "
+"behaviour, with a mix of short breaks for your eyes and wrists, as well as "
+"longer breaks to keep your body moving and your mind on task."
+msgstr ""
+"“Fasilə taymeri” kompüterdən nə qədər istifadə etdiyinizi izləyir və "
+"müntəzəm fasilə verməyi xatırladır. O, sağlam vərdişləri təşviq etmək üçün "
+"hazırlanıb: gözləriniz və biləkləriniz üçün qısa fasilələr, bədəninizi "
+"hərəkətdə, diqqətinizi isə işdə saxlamaq üçün daha uzun fasilələr təklif "
+"edir."
+
+#: data/metainfo/org.gnome.BreakTimer.metainfo.xml.in.in:12
+msgid ""
+"Break Timer is easy to set up, so you can pick a break schedule that works "
+"for you and it will carry on working in the background."
+msgstr ""
+"“Fasilə taymeri”ni quraşdırmaq asandır: sizə uyğun fasilə cədvəlini seçin və"
+" o, arxa planda işləməyə davam edəcək."
+
+#: data/metainfo/org.gnome.BreakTimer.metainfo.xml.in.in:16
+#: data/metainfo/org.gnome.BreakTimer.metainfo.xml.in.in:18
+msgid "Dylan McCall, et al."
+msgstr "Dylan McCall və başqaları"
+
+#: data/metainfo/org.gnome.BreakTimer.metainfo.xml.in.in:35
+msgid "Easily turn on break timers"
+msgstr "Fasilə taymerlərini asanlıqla yandırın"
+
+#: data/metainfo/org.gnome.BreakTimer.metainfo.xml.in.in:39
+msgid "Check on their status at any time"
+msgstr "Onların vəziyyətini istənilən vaxt yoxlayın"
+
+#: src/common/NaturalTime.vala:46
+#, c-format
+msgid "%d second"
+msgid_plural "%d seconds"
+msgstr[0] "%d saniyə"
+msgstr[1] "%d saniyə"
+
+#: src/common/NaturalTime.vala:49
+#, c-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d dəqiqə"
+msgstr[1] "%d dəqiqə"
+
+#: src/common/NaturalTime.vala:52
+#, c-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d saat"
+msgstr[1] "%d saat"
+
+#: src/daemon/Application.vala:28
+msgid "GNOME Break Timer"
+msgstr "GNOME Fasilə taymeri"
+
+#. %s will be replaced with a string that describes a time interval, such as
+#. "2 minutes", "40 seconds" or "1 hour"
+#: src/daemon/microbreak/MicroBreakView.vala:58
+#, c-format
+msgid "Microbreak starts in %s"
+msgid_plural "Microbreak starts in %s"
+msgstr[0] "Mikro fasilənin başlamasına %s qalır"
+msgstr[1] "Mikro fasilənin başlamasına %s qalır"
+
+#: src/daemon/microbreak/MicroBreakView.vala:63
+msgid "Time for a microbreak"
+msgstr "Mikro fasilə vaxtıdır"
+
+#: src/daemon/microbreak/MicroBreakView.vala:74
+msgid "Take a break from typing and look away from the screen"
+msgstr "Yazmağa ara verin və ekrandan uzağa baxın"
+
+#: src/daemon/microbreak/MicroBreakView.vala:76
+msgid "It’s time for a micro break"
+msgstr "Mikro fasilə vaxtıdır"
+
+#. %s will be replaced with a string that describes a time interval, such as
+#. "2 minutes", "40 seconds" or "1 hour"
+#: src/daemon/microbreak/MicroBreakView.vala:93
+#, c-format
+msgid "You were due to take a micro break %s ago"
+msgid_plural "You were due to take a micro break %s ago"
+msgstr[0] "%s əvvəl mikro fasilə verməli idiniz"
+msgstr[1] "%s əvvəl mikro fasilə verməli idiniz"
+
+#: src/daemon/microbreak/MicroBreakView.vala:98
+msgid "Overdue micro break"
+msgstr "Gecikmiş mikro fasilə"
+
+#: src/daemon/microbreak/MicroBreakView.vala:108
+msgid "Your micro break has ended"
+msgstr "Mikro fasiləniz bitdi"
+
+#: src/daemon/microbreak/MicroBreakView.vala:110
+#: src/daemon/restbreak/RestBreakView.vala:146
+msgid "Break is over"
+msgstr "Fasilə bitdi"
+
+#. Label for a notification action that skips the current break
+#: src/daemon/microbreak/MicroBreakView.vala:122
+msgid "Skip this one"
+msgstr "Bunu ötür"
+
+#. Label for a notification action that shows information about the current
+#. break
+#: src/daemon/microbreak/MicroBreakView.vala:124
+#: src/daemon/restbreak/RestBreakView.vala:160
+msgid "What should I do?"
+msgstr "Nə etməliyəm?"
+
+#. %s will be replaced with a string that describes a time interval, such as
+#. "2 minutes", "40 seconds" or "1 hour"
+#: src/daemon/restbreak/RestBreakView.vala:61
+#, c-format
+msgid "Break starts in %s"
+msgid_plural "Break starts in %s"
+msgstr[0] "Fasilənin başlamasına %s qalır"
+msgstr[1] "Fasilənin başlamasına %s qalır"
+
+#: src/daemon/restbreak/RestBreakView.vala:66
+#: src/daemon/restbreak/RestBreakView.vala:82
+msgid "Time for a break"
+msgstr "Fasilə vaxtıdır"
+
+#. FIXME: Should say how long the break is?
+#: src/daemon/restbreak/RestBreakView.vala:80
+msgid ""
+"It’s time to take a break. Get away from the computer for a little while!"
+msgstr "Fasilə vermək vaxtıdır. Bir az kompüterdən uzaqlaşın!"
+
+#. %s will be replaced with a string that describes a time interval, such as
+#. "2 minutes", "40 seconds" or "1 hour"
+#: src/daemon/restbreak/RestBreakView.vala:102
+#, c-format
+msgid "There is %s remaining in your break"
+msgid_plural "There are %s remaining in your break"
+msgstr[0] "Fasilənizin bitməsinə %s qalır"
+msgstr[1] "Fasilənizin bitməsinə %s qalır"
+
+#: src/daemon/restbreak/RestBreakView.vala:107
+msgid "Break interrupted"
+msgstr "Fasilə yarımçıq kəsildi"
+
+#. %s will be replaced with a string that describes a time interval, such as
+#. "2 minutes", "40 seconds" or "1 hour"
+#: src/daemon/restbreak/RestBreakView.vala:127
+#, c-format
+msgid "You were due to take a break %s ago"
+msgid_plural "You were due to take a break %s ago"
+msgstr[0] "%s əvvəl fasilə verməli idiniz"
+msgstr[1] "%s əvvəl fasilə verməli idiniz"
+
+#: src/daemon/restbreak/RestBreakView.vala:132
+msgid "Overdue break"
+msgstr "Gecikmiş fasilə"
+
+#: src/daemon/restbreak/RestBreakView.vala:144
+msgid "Your break time has ended"
+msgstr "Fasilə vaxtınız bitdi"
+
+#. Label for a notification action that will delay the current break for a few
+#. minutes
+#: src/daemon/restbreak/RestBreakView.vala:158
+msgid "Remind me later"
+msgstr "Sonra xatırlat"
+
+#: src/settings/Application.vala:136
+msgid "translator-credits"
+msgstr "Ramal Rahimov <jhonaluman@gmail.com>"
+
+#: src/settings/BreakSettingsDialog.vala:57
+msgid "A mix of short breaks and long breaks"
+msgstr "Qısa və uzun fasilələrin qarışığı"
+
+#: src/settings/BreakSettingsDialog.vala:61
+msgid "Occasional long breaks"
+msgstr "Arabir uzun fasilələr"
+
+#: src/settings/BreakSettingsDialog.vala:65
+msgid "Frequent short breaks"
+msgstr "Tez-tez qısa fasilələr"
+
+#: src/settings/MainWindow.vala:66
+msgid "About"
+msgstr "Haqqında"
+
+#: src/settings/MainWindow.vala:67
+msgid "Quit"
+msgstr "Çıx"
+
+#: src/settings/MainWindow.vala:110
+msgid ""
+"Break Timer needs permission to start automatically and run in the "
+"background"
+msgstr ""
+"“Fasilə taymeri”nin avtomatik başlaması və arxa planda işləməsi üçün icazə "
+"lazımdır"
+
+#. Label for a button that opens GNOME Settings to change permissions
+#: src/settings/MainWindow.vala:113
+msgid "Open Settings"
+msgstr "Tənzimləmələri aç"
+
+#: src/settings/MainWindow.vala:178 data/ui/settings-panels.blp:8
+#: data/ui/settings-panels.blp:46 data/ui/settings-panels.blp:113
+msgid "Welcome Tour"
+msgstr "Tanışlıq turu"
+
+#: src/settings/microbreak/MicroBreakInfoWidget.vala:32
+#: src/settings/microbreak/MicroBreakSettingsWidget.vala:29
+msgid "Microbreak"
+msgstr "Mikro fasilə"
+
+#. %s will be replaced with a string that describes a time interval, such as
+#. "2 minutes", "40 seconds" or "1 hour"
+#: src/settings/microbreak/MicroBreakInfoWidget.vala:52
+#, c-format
+msgid "Take a break from typing and look away from the screen for %s."
+msgid_plural "Take a break from typing and look away from the screen for %s."
+msgstr[0] "%s yazmağa ara verin və ekrandan uzağa baxın."
+msgstr[1] "%s yazmağa ara verin və ekrandan uzağa baxın."
+
+#: src/settings/microbreak/MicroBreakInfoWidget.vala:57
+msgid "It’s microbreak time"
+msgstr "Mikro fasilə vaxtıdır"
+
+#: src/settings/microbreak/MicroBreakInfoWidget.vala:59
+msgid "I'll chime when it’s time to use the computer again."
+msgstr ""
+"Kompüterdən yenidən istifadə etmək vaxtı çatdıqda səs siqnalı verəcəyəm."
+
+#: src/settings/microbreak/MicroBreakSettingsWidget.vala:30
+msgid "Pause frequently to relax your eyes"
+msgstr "Gözlərinizi dincəltmək üçün tez-tez ara verin"
+
+#. Label that explains a countdown timer, which shows a string such as "5
+#. minutes"
+#: src/settings/microbreak/MicroBreakStatusWidget.vala:30
+msgid "Your next microbreak is in"
+msgstr "Növbəti mikro fasiləyə qalan vaxt"
+
+#: src/settings/microbreak/MicroBreakStatusWidget.vala:31
+msgid "It's time for a microbreak"
+msgstr "Mikro fasilə vaxtıdır"
+
+#: src/settings/restbreak/RestBreakInfoWidget.vala:32
+msgid "Break"
+msgstr "Fasilə"
+
+#. %s will be replaced with a string that describes a time interval, such as
+#. "2 minutes", "40 seconds" or "1 hour"
+#: src/settings/restbreak/RestBreakInfoWidget.vala:52
+#, c-format
+msgid "Your break has %s remaining. I’ll remind you when it’s over."
+msgid_plural "Your break has %s remaining. I’ll remind you when it’s over."
+msgstr[0] "Fasilənizin bitməsinə %s qalır. Bitdikdə sizə xatırladacağam."
+msgstr[1] "Fasilənizin bitməsinə %s qalır. Bitdikdə sizə xatırladacağam."
+
+#: src/settings/restbreak/RestBreakInfoWidget.vala:57
+msgid "It’s break time"
+msgstr "Fasilə vaxtıdır"
+
+#: src/settings/restbreak/RestBreakInfoWidget.vala:58
+msgid "Take some time away from the computer. Stretch and move around."
+msgstr "Bir müddət kompüterdən uzaqlaşın. Dartının və hərəkət edin."
+
+#: src/settings/restbreak/RestBreakSettingsWidget.vala:29
+msgid "Full break"
+msgstr "Tam fasilə"
+
+#: src/settings/restbreak/RestBreakSettingsWidget.vala:30
+msgid "And take some longer breaks to stretch your legs"
+msgstr "Ayaqlarınızı açmaq üçün isə daha uzun fasilələr verin"
+
+#: src/settings/restbreak/RestBreakSettingsWidget.vala:34
+msgid "Lock the screen during breaks"
+msgstr "Fasilələr zamanı ekranı kilidlə"
+
+#. Label that explains a countdown timer, which shows a string such as "30
+#. minutes"
+#: src/settings/restbreak/RestBreakStatusWidget.vala:30
+msgid "Your next full break is in"
+msgstr "Növbəti tam fasiləyə qalan vaxt"
+
+#: src/settings/restbreak/RestBreakStatusWidget.vala:31
+msgid "It's break time"
+msgstr "Fasilə vaxtıdır"
+
+#: src/settings/timerbreak/TimerBreakSettingsWidget.vala:31
+msgid "Every"
+msgstr "Tezlik"
+
+#: src/settings/timerbreak/TimerBreakSettingsWidget.vala:36
+msgid "For"
+msgstr "Müddət"
+
+#: src/settings/widgets/BreakConfigurationChooser.vala:52
+msgid "Choose your break schedule"
+msgstr "Fasilə cədvəlinizi seçin"
+
+#: data/ui/settings-panels.blp:21
+msgid "Welcome to Break Timer!"
+msgstr "“Fasilə taymeri”nə xoş gəlmisiniz!"
+
+#: data/ui/settings-panels.blp:27
+msgid "Breaks are good for you. We'll help you to take them."
+msgstr "Fasilələr sizin üçün faydalıdır. Onları verməyinizə kömək edəcəyik."
+
+#: data/ui/settings-panels.blp:34
+msgid "Just switch me on to get started"
+msgstr "Başlamaq üçün sadəcə məni yandırın"
+
+#: data/ui/settings-panels.blp:62
+msgid "Break and micro breaks"
+msgstr "Fasilə və mikro fasilələr"
+
+#: data/ui/settings-panels.blp:68
+msgid "Break Timer lets you take small micro breaks as well as longer breaks."
+msgstr ""
+"“Fasilə taymeri” həm kiçik mikro fasilələr, həm də daha uzun fasilələr "
+"verməyə imkan verir."
+
+#: data/ui/settings-panels.blp:74
+msgid ""
+"Micro breaks are a chance to look away from the screen and rest your hands."
+msgstr ""
+"Mikro fasilələr ekrandan uzağa baxmaq və əllərinizi dincəltmək üçün "
+"fürsətdir."
+
+#: data/ui/settings-panels.blp:80
+msgid "Full breaks are time to get away from your computer and move around."
+msgstr "Tam fasilələr kompüterdən uzaqlaşmaq və hərəkət etmək üçündür."
+
+#: data/ui/settings-panels.blp:94
+msgid "You can change the types of breaks and their timings from the settings"
+msgstr "Fasilə növlərini və vaxtlarını tənzimləmələrdən dəyişə bilərsiniz"
+
+#: data/ui/settings-panels.blp:104
+msgid "OK, got it!"
+msgstr "Aydındır!"
+
+#: data/ui/settings-panels.blp:128
+msgid "You can leave me to it"
+msgstr "Qalanını mənə buraxa bilərsiniz"
+
+#: data/ui/settings-panels.blp:134
+msgid ""
+"Break Timer will carry on working in the background, even if you close it."
+msgstr "Bağlasanız belə, “Fasilə taymeri” arxa planda işləməyə davam edəcək."
+
+#: data/ui/settings-panels.blp:148
+msgid "Ready to go"
+msgstr "Hər şey hazırdır"
+
+#: data/ui/settings-panels.blp:157
+msgid ""
+"If this continues the next time you log in, please <a "
+"href=\"https://gitlab.gnome.org/GNOME/gnome-break-timer/issues\">open a bug "
+"report</a>."
+msgstr ""
+"Növbəti dəfə daxil olduqda bu davam edərsə, <a "
+"href=\"https://gitlab.gnome.org/GNOME/gnome-break-timer/issues\">xəta "
+"hesabatı açın</a>."
+
+#: data/ui/settings-panels.blp:159
+msgid "Break Timer isn’t responding"
+msgstr "“Fasilə taymeri” cavab vermir"
+
+#: data/ui/settings-panels.blp:164
+msgid "Turn me on to get those breaks going"
+msgstr "Fasilələrin başlaması üçün məni yandırın"
+
+#: data/ui/settings-panels.blp:166
+msgid "Break Timer is taking a break"
+msgstr "“Fasilə taymeri” fasilədədir"
